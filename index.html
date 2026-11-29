@@ -3,17 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tshiamo Matshaba | Data Scientist</title>
+    <title>Tshiamo Matshaba | AI & Data Scientist</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 
+    <!-- Hero Section: Fast, scannable proof of work -->
     <header class="hero">
         <div class="hero-content">
             <h1>Tshiamo Matshaba</h1>
-            <h2>Data Scientist | AI & Machine Learning</h2>
-            <p class="certifications">11x Certified (Microsoft, IBM, Google)</p>
+            <h2>AI & Data Scientist | Building Enterprise-Grade LLM Applications</h2>
+            <p class="certifications">11x Certified (Microsoft, IBM, Google) | Top Achiever</p>
             
             <div class="social-links">
                 <a href="https://linkedin.com/in/tshiamo-matshaba" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
@@ -21,121 +22,71 @@
                 <a href="mailto:tshiamomjakes@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
             </div>
 
-            <!-- Clean CV Link -->
-            <a href="Tshiamo_Matshaba_Master_CV.pdf" class="btn" download>Download CV</a>
+            <div class="hero-cta">
+                <a href="Tshiamo_Matshaba_Master_CV.pdf" class="btn" download>Download CV</a>
+                <a href="#projects" class="btn btn-outline">View My Work</a>
+            </div>
         </div>
     </header>
 
     <main>
+        <!-- About: Concise summary -->
         <section id="about">
             <h3>Professional Summary</h3>
-            <p>Final-year Data Scientist with a 1-year commercial internship, an 82.3% core Data Science average, and 11 industry certifications. A Golden Key member and Eduvos Top Achiever, I specialise in building predictive models, automating data pipelines, and creating AI-driven dashboards that drive measurable business impact.</p>
+            <p>Final-year Data Scientist and AI Engineer with a 1-year commercial internship and a strong academic record (73.9% final-year average, 82.3% core Data Science average). I specialize in building production-ready predictive models and Generative AI applications, with hands-on experience in the full data lifecycle, from ETL pipelines to deploying interactive Streamlit dashboards.</p>
         </section>
 
-        <section id="skills">
-            <h3>Technical Skills</h3>
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <h4><i class="fas fa-code"></i> Programming</h4>
-                    <p>Python (Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn), R, SQL</p>
+        <!-- Featured Projects: The "Proof Surface" -->
+        <section id="projects">
+            <h3>Featured Projects</h3>
+            
+            <div class="glass-card">
+                <h4>Financial Earnings RAG Agent <em>(Live App)</em></h4>
+                <p>Built an enterprise-grade Retrieval-Augmented Generation (RAG) agent to analyze 270+ page financial reports. Engineered a memory-safe PDF ingestion pipeline and implemented strict hallucination guardrails with a live web-search fallback for up-to-date queries.</p>
+                <p class="tech-stack"><strong>Tech:</strong> LangChain, Groq (Llama-3), FAISS, PyMuPDF4LLM, Streamlit</p>
+                <div class="project-links">
+                    <a href="https://financial-rag-agent.streamlit.app/" target="_blank" class="btn-small btn-live">🚀 View Live App</a>
+                    <a href="https://github.com/TshiamoMatshaba/financial-rag-agent" target="_blank" class="btn-small">View Code</a>
                 </div>
-                <div class="skill-card">
-                    <h4><i class="fas fa-brain"></i> Machine Learning & AI</h4>
-                    <p>Supervised Learning, Unsupervised Learning, Neural Networks, Generative AI, LLMs & Prompt Engineering, Model Evaluation.</p>
+            </div>
+
+            <div class="glass-card">
+                <h4>Eskom Energy Demand Forecasting <em>(Live App)</em></h4>
+                <p>Developed a time-series forecasting model to predict South Africa's residual energy demand using weather and Eskom grid data. Achieved a 0.98% MAPE, beating the naive baseline by ~80% through rigorous feature engineering and an XGBoost pipeline.</p>
+                <p class="tech-stack"><strong>Tech:</strong> Python, XGBoost, Pandas, Streamlit, Open-Meteo API</p>
+                <div class="project-links">
+                    <a href="https://eskom-energy-forecasting.streamlit.app/" target="_blank" class="btn-small btn-live">🚀 View Live App</a>
+                    <a href="https://github.com/TshiamoMatshaba/eskom-energy-forecasting" target="_blank" class="btn-small">View Code</a>
                 </div>
-                <div class="skill-card">
-                    <h4><i class="fas fa-chart-pie"></i> Data Visualisation</h4>
-                    <p>Microsoft Power BI, Python (Matplotlib, Seaborn), R (ggplot2), Advanced Excel.</p>
-                </div>
-                <div class="skill-card">
-                    <h4><i class="fas fa-database"></i> Data Engineering</h4>
-                    <p>Dataset sourcing, cleaning & preprocessing, Database design & normalisation, Advanced SQL, Pandera.</p>
-                </div>
-                <div class="skill-card">
-                    <h4><i class="fas fa-calculator"></i> Statistics & Mathematics</h4>
-                    <p>Descriptive & Inferential Statistics, Hypothesis Testing, Linear & Multiple Regression, Linear Algebra.</p>
-                </div>
-                <div class="skill-card">
-                    <h4><i class="fas fa-cloud"></i> Cloud & Tools</h4>
-                    <p>Microsoft Azure, AWS core services, Google Analytics, IoT data analytics, Linux/Unix.</p>
+            </div>
+            
+            <div class="glass-card">
+                <h4>Nedbank Transaction Volume Forecasting</h4>
+                <p>Built a robust time-series model to predict daily transaction volumes up to 30 days ahead, reducing forecast error by 12% compared to the baseline using LightGBM and CatBoost.</p>
+                <p class="tech-stack"><strong>Tech:</strong> LightGBM, CatBoost, Feature Engineering, Power BI</p>
+                <div class="project-links">
+                    <a href="https://github.com/TshiamoMatshaba/Nedbank-Transaction-Volume-Forecasting-Challenge" target="_blank" class="btn-small">View Code</a>
                 </div>
             </div>
         </section>
 
+        <!-- Experience: Quantified impact -->
         <section id="experience">
             <h3>Experience</h3>
             <div class="glass-card">
                 <h4>Data Scientist (Intern) · Spane4All</h4>
                 <p class="date">October 2025 – May 2026</p>
                 <ul>
-                    <li>Built, trained, and evaluated supervised machine learning models, <strong>reducing model estimation error by 20%</strong>.</li>
+                    <li>Built and evaluated supervised machine learning models, **reducing model estimation error by 20%**.</li>
                     <li>Implemented Monte Carlo simulations to stress-test credit models and ensure regulatory alignment.</li>
-                    <li>Designed and delivered interactive Power BI dashboards that enabled client stakeholders to make evidence-based decisions.</li>
-                </ul>
-            </div>
-            <div class="glass-card">
-                <h4>Tech Campaign Manager · Retail Communication Solutions</h4>
-                <p class="date">July 2024 – December 2024</p>
-                <ul>
-                    <li>Applied quantitative analysis to CRM campaign strategy, identifying performance patterns and recommending data-backed optimisations.</li>
+                    <li>Designed and delivered interactive Power BI dashboards for client stakeholders.</li>
                 </ul>
             </div>
         </section>
 
-        <section id="leadership">
-            <h3>Leadership & Volunteer Work</h3>
-            <div class="glass-card">
-                <h4>President, Student Representative Council</h4>
-                <p class="date">February 2025 – December 2025</p>
-                <ul>
-                    <li>Led evidence-based advocacy and stakeholder communication at senior management level, resolving a campus water crisis.</li>
-                </ul>
-            </div>
-            <div class="glass-card">
-                <h4>Electoral Officer · Independent Electoral Commission (IEC)</h4>
-                <p class="date">2026</p>
-                <ul>
-                    <li>Processed ballots and managed sensitive voter data with absolute integrity and precision during 14+ hour shifts.</li>
-                </ul>
-            </div>
-            <div class="glass-card">
-                <h4>Volunteer Data Analyst · Statistics Without Borders</h4>
-                <p class="date">Ongoing</p>
-                <ul>
-                    <li>Accepted as a volunteer to apply data analysis skills to pro bono, social-impact projects.</li>
-                </ul>
-            </div>
-        </section>
-
-        <section id="projects">
-            <h3>Featured Projects</h3>
-            <div class="glass-card">
-                <h4>Nedbank Transaction Volume Forecasting</h4>
-                <p>Built a robust time-series forecasting model to predict daily transaction volumes up to 30 days ahead. Reduced forecast error significantly using LightGBM, CatBoost, and advanced feature engineering.</p>
-                <a href="https://github.com/TshiamoMatshaba/Nedbank-Transaction-Volume-Forecasting-Challenge" target="_blank" class="btn-small">View Code</a>
-            </div>
-            <div class="glass-card">
-    <h4>Eskom Energy Demand Forecasting <em>(Live App)</em></h4>
-    <p>Built an XGBoost machine learning pipeline to predict South African residual energy demand using 40,000+ hours of weather and Eskom grid data. Achieved a <strong>0.98% MAPE</strong>, beating the naive baseline by ~80%.</p>
-    <p class="tech-stack"><strong>Tech:</strong> XGBoost, Streamlit, Pandas, Open-Meteo API</p>
-    <div style="display: flex; gap: 10px; margin-top: 15px;">
-        <a href="https://eskom-energy-forecasting.streamlit.app/" target="_blank" class="btn-small" style="background-color: #64ffda; color: #0a192f;">🚀 View Live App</a>
-        <a href="https://github.com/TshiamoMatshaba/eskom-energy-forecasting" target="_blank" class="btn-small">View Code</a>
-    </div>
-<div class="glass-card">
-    <h4>Financial Earnings RAG Agent <em>(In Development)</em></h4>
-    <p>Building an enterprise-grade Retrieval-Augmented Generation (RAG) agent to analyze 50+ page financial earnings reports. Features semantic search via FAISS, LangChain, and strict hallucination guardrails to ensure accurate, cited answers for traders.</p>
-    <p class="tech-stack"><strong>Tech:</strong> LangChain, LLMs, FAISS, Hugging Face, Streamlit</p>
-    <div style="display: flex; gap: 10px; margin-top: 15px;">
-        <a href="https://github.com/TshiamoMatshaba/financial-rag-agent" target="_blank" class="btn-small" style="background-color: #555; color: #fff; cursor: not-allowed;">🚧 App Coming Soon</a>
-        <a href="https://github.com/TshiamoMatshaba/financial-rag-agent" target="_blank" class="btn-small">View Code</a>
-    </div>
-</div>
-        </section>
-
+        <!-- Education & Certifications -->
         <section id="education">
             <h3>Education & Certifications</h3>
-            
             <div class="glass-card">
                 <h4>BSc in Information Technology (Data Science)</h4>
                 <p class="date">Eduvos · Feb 2024 – Nov 2026</p>
@@ -143,50 +94,19 @@
                 <p><em>Golden Key International Honour Society | Eduvos Top Achiever | McKinsey Forward Participant</em></p>
                 <a href="certificates/top_achiever.pdf" target="_blank" class="btn-small" style="margin-top: 15px;">View Top Achiever Award</a>
             </div>
-
             <div class="glass-card">
-                <h4>Professional Certifications (12 Total)</h4>
-                
+                <h4>Professional Certifications (11 Total)</h4>
                 <div class="cert-grid">
-                    <!-- Microsoft -->
-                    <div class="cert-category">
-                        <h5>Microsoft</h5>
-                        <ul class="cert-list">
-                            <li>Power BI Data Analyst Associate (PL-300) <a href="certificates/ms_powerbi.pdf" target="_blank">View Credential</a></li>
-                            <li>Azure Data Fundamentals (DP-900) <a href="certificates/ms_azure_data.pdf" target="_blank">View Credential</a></li>
-                            <li>Azure Fundamentals (AZ-900) <a href="#" target="_blank">View Credential (Add PDF)</a></li>
-                        </ul>
-                    </div>
-
-                    <!-- IBM -->
-                    <div class="cert-category">
-                        <h5>IBM</h5>
-                        <ul class="cert-list">
-                            <li>Applied Data Science with Python (Level 2) <a href="certificates/ibm_python2.pdf" target="_blank">View Credential</a></li>
-                            <li>Generative AI in Action <a href="certificates/ibm_generative_ai.pdf" target="_blank">View Credential</a></li>
-                            <li>Artificial Intelligence Fundamentals <a href="certificates/ibm_ai_fundamentals.pdf" target="_blank">View Credential</a></li>
-                            <li>Data Fundamentals <a href="certificates/ibm_data_fundamentals.pdf" target="_blank">View Credential</a></li>
-                            <li>Data Analysis Using Python <a href="certificates/ibm_data_analysis.pdf" target="_blank">View Credential</a></li>
-                            <li>Data Visualization Using Python <a href="certificates/ibm_dataviz.pdf" target="_blank">View Credential</a></li>
-                            <li>Python for Data Science <a href="certificates/ibm_python_ds.pdf" target="_blank">View Credential</a></li>
-                        </ul>
-                    </div>
-
-                    <!-- Other -->
-                    <div class="cert-category">
-                        <h5>Google & Other</h5>
-                        <ul class="cert-list">
-                            <li>FinTech Literacy Program (AIDF) <a href="certificates/fintech.pdf" target="_blank">View Credential</a></li>
-                            <li>Google Analytics Certification <a href="#" target="_blank">View Credential (Add PDF)</a></li>
-                        </ul>
-                    </div>
+                    <div class="cert-category"><h5>Microsoft</h5><ul><li>Power BI Data Analyst Associate (PL-300)</li><li>Azure Fundamentals (AZ-900)</li><li>Azure Data Fundamentals (DP-900)</li></ul></div>
+                    <div class="cert-category"><h5>IBM</h5><ul><li>Applied Data Science with Python (Level 2)</li><li>Generative AI in Action</li><li>AI Fundamentals</li><li>+ 4 more</li></ul></div>
+                    <div class="cert-category"><h5>Other</h5><ul><li>Google Analytics Certification</li><li>FinTech Literacy Program (AIDF)</li></ul></div>
                 </div>
             </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 Tshiamo Matshaba. Built with Python, Bash, and a lot of coffee.</p>
+        <p>&copy; 2026 Tshiamo Matshaba. Built with Python, Streamlit, and a lot of coffee.</p>
     </footer>
 </body>
 </html>
