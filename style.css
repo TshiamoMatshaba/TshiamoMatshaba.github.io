@@ -1,4 +1,3 @@
-/* --- Global Fonts & Colors --- */
 :root {
     --bg-dark: #050505;
     --bg-card: #0d1117;
@@ -35,7 +34,6 @@ body {
     padding: 40px 20px;
 }
 
-/* Dot Matrix Background Effect */
 .hero::before {
     content: '';
     position: absolute;
@@ -72,7 +70,6 @@ body {
     margin-bottom: 25px;
 }
 
-/* --- Social Icons --- */
 .social-links {
     display: flex;
     justify-content: center;
@@ -91,7 +88,6 @@ body {
     transform: translateY(-3px);
 }
 
-/* --- Buttons --- */
 .hero-cta {
     display: flex;
     gap: 20px;
@@ -147,7 +143,6 @@ body {
     background-color: #4fd1c5;
 }
 
-/* --- Content Sections --- */
 main {
     max-width: 1000px;
     margin: 0 auto;
@@ -171,7 +166,6 @@ p {
     margin-bottom: 15px;
 }
 
-/* --- Glassmorphism Cards --- */
 .glass-card {
     background: rgba(255, 255, 255, 0.03);
     border: 1px solid rgba(255, 255, 255, 0.1);
@@ -221,7 +215,6 @@ li {
     margin-top: 15px;
 }
 
-/* --- Certifications Grid --- */
 .cert-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
